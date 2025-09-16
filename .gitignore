@@ -1,0 +1,16 @@
+venv/
+
+__pycache__/
+
+data/
+fsp_files/
+
+good_data.txt
+ga_results_all.csv
+ga_results_elite.csv
+
+ga_results*
+
+gitcommands.txt
+
+info.txt
